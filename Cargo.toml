@@ -1,0 +1,29 @@
+[package]
+name = "ily_gfs_versionchanger"
+description = "Offline-safe Minecraft version installer for Calagopus using MCJars."
+authors = ["Lingyu-ILY"]
+version = "1.0.4"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+wings-api = { workspace = true }
+async-trait = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+axum = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sqlx = { workspace = true }
+uuid = { workspace = true }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+indexmap = { workspace = true }
+url = { version = "2.5.8", features = ["serde"] }
+regex = { workspace = true }
+compact_str = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
